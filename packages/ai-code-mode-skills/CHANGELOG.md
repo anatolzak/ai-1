@@ -1,5 +1,13 @@
 # @tanstack/ai-code-mode-skills
 
+## 0.2.10
+
+### Patch Changes
+
+- Updated dependencies [[`18e5f4d`](https://github.com/TanStack/ai/commit/18e5f4d9746a26c3194929ea4b49673728e8eaa5)]:
+  - @tanstack/ai@0.32.1
+  - @tanstack/ai-code-mode@0.2.10
+
 ## 0.2.9
 
 ### Patch Changes

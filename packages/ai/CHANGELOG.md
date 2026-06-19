@@ -1,5 +1,27 @@
 # @tanstack/ai
 
+## 0.32.1
+
+### Patch Changes
+
+- [#789](https://github.com/TanStack/ai/pull/789) [`18e5f4d`](https://github.com/TanStack/ai/commit/18e5f4d9746a26c3194929ea4b49673728e8eaa5) - fix: forward token usage on the structured-output fallback path
+
+  `fallbackStructuredOutputStream` — used by `chat({ outputSchema, stream: true })`
+  whenever an adapter resolves the schema through the non-streaming
+  `structuredOutput()` rather than a native streaming or combined path (in practice
+  Ollama, plus Anthropic and Gemini models that predate combined tools+schema
+  support) — wrapped `structuredOutput()` but dropped the `usage` from its result.
+  Consumers reading `RUN_FINISHED.usage` saw `undefined`, and the engine's
+  `runOnUsage` middleware hook (gated on `chunk.usage`) never fired, so
+  cost-tracking and observability layers reported zero token counts on that path.
+
+  The synthesized `RUN_FINISHED` now carries the adapter-reported `usage`, matching
+  the native streaming path. Adapters that don't report usage are unaffected (no
+  `usage` key is emitted).
+
+- Updated dependencies []:
+  - @tanstack/ai-event-client@0.6.4
+
 ## 0.32.0
 
 ### Minor Changes

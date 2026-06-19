@@ -1,5 +1,13 @@
 # @tanstack/ai-devtools-core
 
+## 0.4.13
+
+### Patch Changes
+
+- Updated dependencies [[`18e5f4d`](https://github.com/TanStack/ai/commit/18e5f4d9746a26c3194929ea4b49673728e8eaa5)]:
+  - @tanstack/ai@0.32.1
+  - @tanstack/ai-event-client@0.6.4
+
 ## 0.4.12
 
 ### Patch Changes

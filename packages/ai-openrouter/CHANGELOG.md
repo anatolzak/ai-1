@@ -1,5 +1,14 @@
 # @tanstack/ai-openrouter
 
+## 0.14.1
+
+### Patch Changes
+
+- [#782](https://github.com/TanStack/ai/pull/782) [`1047e40`](https://github.com/TanStack/ai/commit/1047e40856e09f1df070223068210eaf1157d33c) - Surface OpenRouter provider-reported cost on image generation usage, matching
+  the existing text adapter behavior.
+- Updated dependencies [[`18e5f4d`](https://github.com/TanStack/ai/commit/18e5f4d9746a26c3194929ea4b49673728e8eaa5)]:
+  - @tanstack/ai@0.32.1
+
 ## 0.14.0
 
 ### Minor Changes

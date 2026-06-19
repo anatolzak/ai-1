@@ -1,5 +1,13 @@
 # @tanstack/ai-preact
 
+## 0.9.10
+
+### Patch Changes
+
+- Updated dependencies [[`18e5f4d`](https://github.com/TanStack/ai/commit/18e5f4d9746a26c3194929ea4b49673728e8eaa5)]:
+  - @tanstack/ai@0.32.1
+  - @tanstack/ai-client@0.18.1
+
 ## 0.9.9
 
 ### Patch Changes
